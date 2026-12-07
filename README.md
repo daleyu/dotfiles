@@ -74,6 +74,17 @@ back in afterwards; Hyprland then starts `keyd-application-mapper` itself.
 sudo usermod -aG keyd $USER
 ```
 
+## Device access (udev)
+
+Browser configurators (Keychron Launcher, ATK Hub) use WebHID, which needs your
+user to read the device's `/dev/hidraw*`. `udev/*.rules` grant that;
+`install_linux.sh` installs them. To apply them alone, then replug the device:
+```
+sudo install -Dm644 -t /etc/udev/rules.d udev/*.rules
+sudo udevadm control --reload-rules && sudo udevadm trigger --subsystem-match=hidraw
+```
+Use Chrome or another Chromium browser; Firefox has no WebHID.
+
 ## Using Stow for dotfile locations
 
 ```Installation

@@ -1,0 +1,3 @@
+# ATK (Compx) mice, e.g. F1 Leviathan: let the logged-in user reach hidraw for
+# ATK Hub (WebHID, Chrome). Whole vendor, so firmware-update mode still matches.
+KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="373b", TAG+="uaccess"

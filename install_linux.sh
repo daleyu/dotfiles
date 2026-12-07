@@ -29,6 +29,12 @@ if ((${#ARCH_PACKAGES[@]})); then
   yay -S --needed --noconfirm "${ARCH_PACKAGES[@]}"
 fi
 
+# udev rules so browser configurators (WebHID: Keychron Launcher, ATK Hub) can
+# reach keyboards and mice. Copied, not stowed: udev rules should be root-owned.
+sudo install -Dm644 -t /etc/udev/rules.d "$DOTFILES_DIR"/udev/*.rules
+sudo udevadm control --reload-rules
+sudo udevadm trigger --subsystem-match=hidraw
+
 STOW_PACKAGES=(
   alacritty bat delta fontconfig ghostty git herdr hypr lazygit linux mise
   nvim rofi rg spicetify tmux utils waybar yazi zsh

@@ -1,0 +1,2 @@
+# Keychron keyboards: let the logged-in user reach hidraw (WebHID configurators).
+KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="3434", TAG+="uaccess"
