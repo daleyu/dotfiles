@@ -16,9 +16,15 @@ Still working on setting up arch
 
 
 ## Neovim 
-Currently using Neovim nightly
+Currently using the latest stable Neovim release (via mise).
 
-To refresh the moving nightly release:
+To upgrade to a new stable release:
+
+```sh
+mise upgrade github:neovim/neovim
+```
+
+To switch back to nightly, swap the commented line in `mise/.config/mise/config.toml`, then refresh the moving nightly release with:
 
 ```sh
 mise install --force github:neovim/neovim@nightly
