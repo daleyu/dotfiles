@@ -15,6 +15,7 @@
     "./modules/media.jsonc",
     "./modules/workspace.jsonc",
     "./modules/idle-ihibitor.jsonc",
+    "./modules/nightshift.jsonc",
     "./modules/audio.jsonc",
     "./modules/connections.jsonc",
     "./modules/battery.jsonc",
@@ -30,7 +31,8 @@
   "modules-center": [
     "power-profiles-daemon",
     "hyprland/workspaces",
-    "idle_inhibitor"
+    "idle_inhibitor",
+    "group/nightshift"
   ],
   "modules-right": [
     "group/audio",

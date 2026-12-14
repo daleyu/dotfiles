@@ -1,58 +1,51 @@
 {
   "hyprland/workspaces": {
-    "format": "{icon} {windows}",
+    // App icons only; unknown apps get a ghost; empty workspaces a dot.
+    "format": "{icon}{windows}",
+    "format-window-separator": " ",
+    "format-icons": {
+      "default": "",
+      "special": "",
+      "urgent": "",
+      "empty": ""
+    },
     "on-click": "activate",
     "persistent-workspaces": {
       "*": 5
     },
+    // Rules search "class<CLASS>" (regex, case-insensitive); keep [^>]* and (a|b) groups inside class<>. Unknown apps get a ghost.
     "window-rewrite-default": "󰊠",
     "window-rewrite": {
       // --- Work ---
-      "kitty": "󰆍",
-      ".[Gg]hostty.*": "󰆍",
-      "onlyoffice": "󰏆",
-      "firefox": "",
-      ".[Cc]hrome.*": "",
-      "code": "󰨞",
-      ".[Aa]nki.*": "",
-      "azahar": "",
-      "obsidian": "󰹕",
-      "mousepad": "󱓧",
+      "class<kitty>": "󰆍",
+      "class<[^>]*ghostty[^>]*>": "󰆍",
+      "class<[^>]*onlyoffice[^>]*>": "󰏆",
+      "class<firefox>": "",
+      "class<[^>]*chrom(e|ium)[^>]*>": "",
+      "class<(code|code-oss|cursor)>": "󰨞",
+      "class<[^>]*anki[^>]*>": "",
+      "class<azahar>": "",
+      "class<obsidian>": "󰹕",
+      "class<mousepad>": "󱓧",
       // --- Apps ---
-      "discord": "",
-      "spotify": "",
-      ".[Ss]team.*": "",
-      "org.kde.kdeconnect.app": "󰦉",
-      "org.qbittorrent.qBittorrent": "󰘿",
-      // --- Graphics & Visual ---
-      "xdg-desktop-portal-gtk": "",
-      "thunar": "",
-      "yazi": "󰇥",
-      "imv": "󰄄",
-      "swappy": "󰄄",
-      "org.gnome.FileRoller": "",
-      "vlc": "󰕼",
-      "mpv": "󰕼",
+      "class<(discord|vesktop)>": "",
+      "class<spotify>": "",
+      "class<[^>]*steam[^>]*>": "",
+      "class<org.kde.kdeconnect.app>": "󰦉",
+      "class<org.qbittorrent.qBittorrent>": "󰘿",
+      // --- Files & media ---
+      "class<xdg-desktop-portal-gtk>": "",
+      "class<(thunar|dolphin|org\\.kde\\.dolphin)>": "",
+      "class<yazi>": "󰇥",
+      "class<(imv|swappy)>": "󰄄",
+      "class<org.gnome.FileRoller>": "",
+      "class<(vlc|mpv)>": "󰕼",
       // --- System ---
-      "blueman-manager": "",
-      "pavucontrol": "󱕂",
-      "nm-connection-editor": "󰐻",
-      // --- Tool ---
-      "nwg-look": "󰒓",
-      "qt5ct": "󰒓",
-      "qt6ct": "󰒓",
-      "designer": "󰒓",
-      "linguist": "󰒓",
-      "assistant": "󰒓",
-      "pixeltool": "󰒓",
-      "qdbusviewer": "󰒓"
-    },
-    "format-icons": {
-      "active": "󰮯",
-      "special": "󱁂",
-      "default": "󰊠",
-      "urgent": "󰧵",
-      "empty": ""
+      "class<blueman-(manager|adapters)>": "",
+      "class<(pavucontrol|org\\.pulseaudio\\.pavucontrol)>": "󱕂",
+      "class<nm-connection-editor>": "󰐻",
+      // --- Tools ---
+      "class<(nwg-look|qt5ct|qt6ct|designer|linguist|assistant|pixeltool|qdbusviewer|cmake-gui|hyprpolkitagent|system-config-printer)>": "󰒓"
     },
     "show-special": true,
     "all-outputs": true

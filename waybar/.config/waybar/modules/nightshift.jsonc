@@ -1,0 +1,35 @@
+{
+  // Night shift (hyprsunset). Only the icon shows; the level slides out on hover.
+  // Scroll to change warmth, click for on/off, right-click to follow the schedule
+  // in ~/.config/hypr/hyprsunset.conf again.
+  "group/nightshift": {
+    "orientation": "horizontal",
+    "drawer": {
+      "transition-duration": 300,
+      "transition-left-to-right": true
+    },
+    "modules": ["custom/nightshift-icon", "custom/nightshift"]
+  },
+  "custom/nightshift-icon": {
+    "exec": "~/.config/waybar/scripts/nightshift.sh icon",
+    "return-type": "json",
+    "interval": 60,
+    "signal": 9,
+    "on-scroll-up": "~/.config/waybar/scripts/nightshift.sh warmer",
+    "on-scroll-down": "~/.config/waybar/scripts/nightshift.sh cooler",
+    "on-click": "~/.config/waybar/scripts/nightshift.sh toggle",
+    "on-click-right": "~/.config/waybar/scripts/nightshift.sh schedule",
+    "smooth-scrolling-threshold": 1
+  },
+  "custom/nightshift": {
+    "exec": "~/.config/waybar/scripts/nightshift.sh status",
+    "return-type": "json",
+    "interval": 60,
+    "signal": 9,
+    "on-scroll-up": "~/.config/waybar/scripts/nightshift.sh warmer",
+    "on-scroll-down": "~/.config/waybar/scripts/nightshift.sh cooler",
+    "on-click": "~/.config/waybar/scripts/nightshift.sh toggle",
+    "on-click-right": "~/.config/waybar/scripts/nightshift.sh schedule",
+    "smooth-scrolling-threshold": 1
+  }
+}

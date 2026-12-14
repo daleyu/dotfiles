@@ -1,5 +1,8 @@
 {
   "network": {
+    "interval": 2,
+    // Click toggles between the icon and live speed.
+    "format-alt": "<span size='9pt'>󰇚 {bandwidthDownBytes} 󰕒 {bandwidthUpBytes}</span>",
     "format-wifi": "{icon}",
     "format-ethernet": "",
     "format-linked": "󱘖",
@@ -17,8 +20,7 @@
     "tooltip-format-wifi": "󱄙  {essid} ({signalStrength}%)\n\n󰐻  Freq: {frequency}GHz\n  {bandwidthDownBytes}   {bandwidthUpBytes}",
     "tooltip-format-ethernet": "󰈀  {ifname} (Connected)\n  {bandwidthDownBytes}   {bandwidthUpBytes}",
     "tooltip-format-linked": "󱘖 {ifname}: No IP Address",
-    "on-click": "nm-applet --indicator",
-    "on-click-right": "pkill nm-applet",
+    "on-click-right": "nm-applet --indicator",
     "on-scroll-up": "nmcli radio wifi on",
     "on-scroll-down": "nmcli radio wifi off"
   },

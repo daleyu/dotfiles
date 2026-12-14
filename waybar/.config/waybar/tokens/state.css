@@ -28,3 +28,14 @@
 #custom-tray-arrow.dnd-inhibited-notification {
   color: #f38ba8;
 }
+
+/* Night shift: warm when on, dim when off. */
+#custom-nightshift-icon.on,
+#custom-nightshift.on {
+  color: #fab387;
+}
+
+#custom-nightshift-icon.off,
+#custom-nightshift.off {
+  color: @outline_variant;
+}

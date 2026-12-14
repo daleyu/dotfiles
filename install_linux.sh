@@ -37,7 +37,7 @@ sudo udevadm trigger --subsystem-match=hidraw
 
 STOW_PACKAGES=(
   alacritty bat delta fontconfig ghostty git herdr hypr lazygit linux mise
-  nvim rofi rg spicetify tmux utils waybar yazi zsh
+  nvim rofi rg spicetify swaync tmux utils waybar yazi zsh
 )
 stow --restow --target="$HOME" --ignore='^Library/' "${STOW_PACKAGES[@]}"
 

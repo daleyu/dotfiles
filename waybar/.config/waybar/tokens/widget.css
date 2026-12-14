@@ -50,6 +50,8 @@
 
 #power-profiles-daemon,
 #idle_inhibitor,
+#nightshift,
+#group-nightshift,
 #mpris,
 #spotify-controls,
 #group-spotify-controls {
@@ -135,4 +137,16 @@
 #tray>.active,
 #tray>.needs-attention {
   -gtk-icon-effect: none;
+}
+
+/* Night shift drawer: the group is the pill; its parts sit inside it. */
+#custom-nightshift-icon,
+#custom-nightshift {
+  background: transparent;
+  margin: 0;
+  padding: 0;
+}
+
+#custom-nightshift {
+  padding-left: 8px;
 }

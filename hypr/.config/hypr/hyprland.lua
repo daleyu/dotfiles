@@ -49,6 +49,12 @@ hl.on("hyprland.start", function()
     hl.exec_cmd("wl-paste --type text --watch cliphist store")
     hl.exec_cmd("wl-paste --type image --watch cliphist store")
     hl.exec_cmd("waybar")
+    -- Notifications + history/Do-not-disturb panel (Waybar bell, top right).
+    hl.exec_cmd("swaync")
+    -- Idle: dim at 10 min, screen off at 20, never lock or suspend (hypridle.conf).
+    -- hyprsunset does the dimming (gamma); it changes nothing until asked.
+    hl.exec_cmd("hyprsunset")
+    hl.exec_cmd("hypridle")
     -- Per-app keyd overrides (~/.config/keyd/app.conf); needs the user in the keyd group.
     hl.exec_cmd("keyd-application-mapper -d")
     hl.exec_cmd("systemctl --user start hyprpolkitagent")

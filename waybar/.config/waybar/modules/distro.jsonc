@@ -1,7 +1,9 @@
 {
   "custom/distro": {
     "format": "",
-    "tooltip": false
+    "on-click": "~/.config/rofi/scripts/power-menu.sh",
+    "tooltip": true,
+    "tooltip-format": "Power menu"
   },
   "custom/terminal": {
     "format": "󰆍",

@@ -8,8 +8,8 @@
 }
 
 #workspaces button {
-  min-width: 32px;
-  padding: 0 4px;
+  min-width: 24px;
+  padding: 0 10px;
   margin: 0 2px;
   background: transparent;
   border-radius: 16px;
@@ -19,7 +19,6 @@
 
 #workspaces button.active {
   padding: 0 12px;
-  margin: 0 2px;
   background-color: @primary;
   color: @on_primary;
 }
@@ -46,10 +45,7 @@
   color: @error_container;
 }
 
-#workspaces button label:first-child {
-  margin-right: 8px;
-}
-
-#workspaces button label:last-child {
-  margin-left: 2px;
+#workspaces button label {
+  margin: 0;
+  padding: 0;
 }
