@@ -38,10 +38,12 @@ grub
 gst-plugin-pipewire
 handy-bin
 htop
+hypridle
 hyprland
 hyprlauncher
 hyprpaper
 hyprpolkitagent
+hyprsunset
 imagemagick
 intel-media-driver
 jq
@@ -89,6 +91,7 @@ spotify-launcher
 steam
 stow
 sudo
+swaync
 system-config-printer
 tmux
 tree-sitter-cli
