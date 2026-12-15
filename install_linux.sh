@@ -35,6 +35,10 @@ sudo install -Dm644 -t /etc/udev/rules.d "$DOTFILES_DIR"/udev/*.rules
 sudo udevadm control --reload-rules
 sudo udevadm trigger --subsystem-match=hidraw
 
+# Kernel sysctl settings (quiet console). Copied, not stowed: /etc/sysctl.d is root-owned.
+sudo install -Dm644 -t /etc/sysctl.d "$DOTFILES_DIR"/sysctl/*.conf
+sudo sysctl --system >/dev/null
+
 STOW_PACKAGES=(
   alacritty bat delta fontconfig ghostty git herdr hypr lazygit linux mise
   nvim rofi rg spicetify swaync tmux utils waybar yazi zsh

@@ -236,6 +236,11 @@ hl.config({
         key_press_enables_dpms  = true,  -- Wake the screen on any key press after dpms off
         mouse_move_enables_dpms = false, -- Mouse movement does not wake the screen; only key presses do
     },
+    render = {
+        -- Don't switch to HDR/wide gamut when an app goes fullscreen: DP-1 runs in 8-bit,
+        -- so the switch leaves a black screen ("wide color gamut ... not in 10-bit mode").
+        cm_auto_hdr = 0,
+    },
 })
 
 

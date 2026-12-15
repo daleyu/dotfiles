@@ -28,7 +28,6 @@ local servers = {
         vtsls = {},
         jsonls = {},
         gopls = {},
-        ts_ls = {},
         sqls = {},
         thriftls = {},
         buf_ls = {},
@@ -65,12 +64,13 @@ return {
                 config = function()
                         require("mason").setup({})
                         require("mason-lspconfig").setup({
+                                -- vtsls is the only TypeScript server; Mason still has ts_ls installed.
+                                automatic_enable = { exclude = { "ts_ls" } },
                                 ensure_installed = {
                                         "lua_ls",
                                         "rust_analyzer",
                                         "bashls",
                                         "jsonls",
-                                        "ts_ls",
                                         "zls",
                                         "eslint",
                                         "thriftls",
